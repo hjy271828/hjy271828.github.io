@@ -4,9 +4,6 @@ body {
 }
 
 nav {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
   margin: 0 8px;
   padding: 20px 36px;
   border-bottom: 1px solid #999;
